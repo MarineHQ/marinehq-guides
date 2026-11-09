@@ -805,7 +805,8 @@ def check(guides):
     print("check: %d guide(s) with issues" % bad)
 
 GA_SNIPPET = """<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','%s');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','%s');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://yachtsupport.systeme.io/"]');if(!a)return;var m=(a.textContent||'').match(/\\$(\\d+)/);gtag('event','begin_checkout',{currency:'AUD',value:m?+m[1]:0,items:[{item_id:a.pathname?a.pathname.replace(/^\\//,''):a.href,item_name:a.pathname?a.pathname.replace(/^\\//,''):a.href}]});});</script>
 </head>"""
 
 _write_orig = None
