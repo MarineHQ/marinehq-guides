@@ -1,6 +1,42 @@
 {
   "jobs": [
     {
+      "id": "sydney-master-4-captain",
+      "code": "MHQ-JB-010",
+      "title": "Master 4 Captain, Sydney Harbour",
+      "location": "Sydney, NSW",
+      "position": "Master 4 Skipper",
+      "family": "Skipper",
+      "type": "Casual",
+      "posted": "2026-12-20",
+      "status": "open",
+      "start": "Christmas and New Year",
+      "summary": "We need a Master 4 captain for casual work on Sydney Harbour over the Christmas and New Year period. One day or several, whatever suits you. We will go through the details when we speak.",
+      "needs": [
+        "Current Master 4 ticket",
+        "Sydney Harbour experience ideal",
+        "Available over Christmas or New Year"
+      ]
+    },
+    {
+      "id": "qld-master-5-delivery-skipper",
+      "code": "MHQ-JB-011",
+      "title": "Master 5 Delivery Skipper, Queensland",
+      "location": "Brisbane, QLD",
+      "position": "Master 5 Delivery Skipper",
+      "family": "Skipper",
+      "type": "Casual",
+      "posted": "2026-12-20",
+      "status": "open",
+      "start": "Short notice, before Christmas",
+      "summary": "We need a Master 5 skipper for a coastal delivery in Queensland, leaving at short notice before Christmas. We will go through the details when we speak.",
+      "needs": [
+        "Current Master 5 ticket",
+        "Coastal delivery experience",
+        "Ready to go at short notice"
+      ]
+    },
+    {
       "id": "sydney-commercial-skippers",
       "title": "Commercial skippers, Sydney Harbour",
       "location": "Sydney, NSW",
@@ -153,23 +189,23 @@
       ]
     },
     {
-        "id": "gc-med-day-work",
-        "code": "MHQ-JB-009",
-        "title": "Shore-based Engineer, MED 2, Gold Coast",
-        "location": "Gold Coast, QLD",
-        "position": "Shore-based Engineer (MED 2)",
-        "family": "Engineer",
-        "type": "Casual and ongoing",
-        "posted": "2026-11-04",
-        "status": "open",
-        "start": "As needed",
-        "summary": "We are looking for a shore-based engineer with an MED 2 on the Gold Coast. The work includes valve maintenance, overboards and similar jobs. It is a hands-on assist role, so light engineering experience is enough. Tell us when you can start when you apply.",
-        "needs": [
-          "Current MED 2 ticket",
-          "Some light engineering experience",
-          "On the Gold Coast or able to get here",
-          "Hands-on, reliable and tidy on board"
-        ]
+      "id": "gc-med-day-work",
+      "code": "MHQ-JB-009",
+      "title": "Shore-based Engineer, MED 2, Gold Coast",
+      "location": "Gold Coast, QLD",
+      "position": "Shore-based Engineer (MED 2)",
+      "family": "Engineer",
+      "type": "Casual and ongoing",
+      "posted": "2026-11-04",
+      "status": "open",
+      "start": "As needed",
+      "summary": "We are looking for a shore-based engineer with an MED 2 on the Gold Coast. The work includes valve maintenance, overboards and similar jobs. It is a hands-on assist role, so light engineering experience is enough. Tell us when you can start when you apply.",
+      "needs": [
+        "Current MED 2 ticket",
+        "Some light engineering experience",
+        "On the Gold Coast or able to get here",
+        "Hands-on, reliable and tidy on board"
+      ]
     }
   ]
 }
