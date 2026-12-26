@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "id": "sydney-private-charter-skipper",
+      "code": "MHQ-JB-012",
+      "title": "Private Charter Skipper, Sydney",
+      "location": "Sydney, NSW",
+      "position": "Private Charter Skipper",
+      "family": "Skipper",
+      "type": "Casual",
+      "posted": "2026-12-26",
+      "status": "open",
+      "start": "Early January 2027",
+      "summary": "We're looking for a skipper for a private charter in Sydney in early January, over several days and nights. We will go through the details when we speak.",
+      "needs": [
+        "Current skipper qualification suitable for the vessel",
+        "Available for several days in early January, nights included"
+      ]
+    },
+    {
       "id": "sydney-master-4-captain",
       "code": "MHQ-JB-010",
       "title": "Master 4 Captain, Sydney Harbour",
@@ -10,30 +27,12 @@
       "type": "Casual",
       "posted": "2026-12-20",
       "status": "open",
-      "start": "Christmas and New Year",
-      "summary": "We need a Master 4 captain for casual work on Sydney Harbour over the Christmas and New Year period. One day or several, whatever suits you. We will go through the details when we speak.",
+      "start": "New Year",
+      "summary": "We need a Master 4 captain for casual work on Sydney Harbour over the New Year period. We will go through the details when we speak.",
       "needs": [
         "Current Master 4 ticket",
         "Sydney Harbour experience ideal",
-        "Available over Christmas or New Year"
-      ]
-    },
-    {
-      "id": "qld-master-5-delivery-skipper",
-      "code": "MHQ-JB-011",
-      "title": "Master 5 Delivery Skipper, Queensland",
-      "location": "Brisbane, QLD",
-      "position": "Master 5 Delivery Skipper",
-      "family": "Skipper",
-      "type": "Casual",
-      "posted": "2026-12-20",
-      "status": "open",
-      "start": "Short notice, before Christmas",
-      "summary": "We need a Master 5 skipper for a coastal delivery in Queensland, leaving at short notice before Christmas. We will go through the details when we speak.",
-      "needs": [
-        "Current Master 5 ticket",
-        "Coastal delivery experience",
-        "Ready to go at short notice"
+        "Available over New Year"
       ]
     },
     {
